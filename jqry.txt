@@ -1,0 +1,24 @@
+jQuery is a fast, small, and feature-rich JavaScript library designed to simplify tasks like:
+
+HTML document traversal and manipulation
+
+Event handling
+
+Animation
+
+AJAX (Asynchronous JavaScript and XML)
+
+It was created to make it easier to work with JavaScript, especially for older browsers that didn’t support modern JavaScript features consistently.
+
+
+         Key Features
+
+DOM Manipulation: Easily add, remove, or modify elements and attributes.
+
+Cross-Browser Compatibility: Handles differences between browsers for you.
+
+AJAX Support: Simplifies sending/receiving data from a server.
+
+Animations: Easily create effects like fading or sliding.
+
+Plugins: Huge ecosystem of plugins for additional functionality. 

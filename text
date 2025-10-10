@@ -1,0 +1,19 @@
+it is a js liabrary
+
+feutures
+
+    fast    
+    small
+
+feuturestic
+
+    synyax
+$ - jQuery object
+
+selector - elements finding  (id, class, tag)
+action - .hide, .show, ready, load
+
+selecting element
+
+by id- $("#id")
+class name
